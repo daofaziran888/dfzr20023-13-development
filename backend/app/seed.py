@@ -4,6 +4,9 @@ from __future__ import annotations
 from typing import Any
 
 SEED_ROWS: dict[str, list[dict[str, Any]]] = {
+    "feed_arrival": [],
+    "feed_receipt": [],
+    "feed_requisition": [],
     "aquafarm": [
         {
             "id": 1, "status": "已确认", "pending": False, "abnormal": False,

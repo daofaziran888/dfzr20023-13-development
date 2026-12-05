@@ -3,8 +3,10 @@ from __future__ import annotations
 
 from app.routers import resource
 from app.routers import cross_module
+from app.routers import feed_warehouse
 
-ROUTERS = [resource, cross_module]
+# 仓储路由含 /api/feed-warehouse 固定前缀，必须排在 /api/{module} 动态路由之前。
+ROUTERS = [feed_warehouse, resource, cross_module]
 
 # Export resource router for backward compatibility
 router = resource.router
